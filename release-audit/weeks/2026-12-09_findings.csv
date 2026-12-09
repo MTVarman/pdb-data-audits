@@ -1,0 +1,48 @@
+check,entry,detail,note,title
+GEOMETRY,35FC,1M:CYS359 SG - SF4 S3 1.888 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of Phaeodactylum tricornutum respiratory complex I
+GEOMETRY,35FC,1N:CYS42 SG - FES S2 1.466 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of Phaeodactylum tricornutum respiratory complex I
+GEOMETRY,35FC,1N:CYS143 SG - SF4 S1 1.794 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of Phaeodactylum tricornutum respiratory complex I
+GEOMETRY,35KH,2M:CYS359 SG - SF4 S3 1.887 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+GEOMETRY,35KH,2N:CYS42 SG - FES S2 1.467 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+GEOMETRY,35KH,2N:CYS143 SG - SF4 S1 1.793 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+GEOMETRY,35KH,1M:CYS359 SG - SF4 S3 1.887 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+GEOMETRY,35KH,1N:CYS42 SG - FES S2 1.466 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+GEOMETRY,35KH,1N:CYS143 SG - SF4 S1 1.794 A,shorter than any real S-S bond (1.90 A floor); atoms overlap (unrecorded),Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,12RQ,A:THR322 OG1 - ACT B405 OXT 2.259 A,no covale record; 2.0-2.3 A band,";Crystal Structure of NSP15 Endoribonuclease from SARS CoV-2 in the Complex with Uridine-3',5'-Diphosphate, Hexagonal Form
+;"
+CONTACT,20XH,B:SER508 OG - A1MCW B701 O1 2.057 A,no covale record; 2.0-2.3 A band,"Crystal structure of Keap1 in complex with a small molecule inhibitor, YUA01-110A"
+CONTACT,21BL,C:THR448 OG1 - PO4 C802 O4 2.273 A,no covale record; 2.0-2.3 A band,PNPase-Apo
+CONTACT,32LV,A:TYR413 OH - EPE A604 O2S 2.29 A,no covale record; 2.0-2.3 A band,Crystal structure of duck serum albumin
+CONTACT,34ZT,6:ARG798 NH2 - ADP 2901 O2A 2.229 A,no covale record; 2.0-2.3 A band,CMG-Mrc1-Tof1-Csm3-Ctf4 - Mcm3-7-4-6 ATPase grip on DNA
+CONTACT,35FC,1N:CYS56 SG - FES 1N801 S2 2.286 A,no covale record; 2.0-2.3 A band,Subtomogram average of Phaeodactylum tricornutum respiratory complex I
+CONTACT,35FD,A:HIS225 NE2 - HEM A502 NB 2.136 A,no covale record; 2.0-2.3 A band,Subtomogram average of Phaeodactylum tricornutum respiratory complex III
+CONTACT,35FD,a:HIS225 NE2 - HEM a501 NA 2.24 A,no covale record; 2.0-2.3 A band,Subtomogram average of Phaeodactylum tricornutum respiratory complex III
+CONTACT,35KH,2N:CYS56 SG - FES 2N801 S2 2.286 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,35KH,3A:HIS225 NE2 - HEM 3A502 NB 2.135 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,35KH,3a:HIS225 NE2 - HEM 3a501 NA 2.24 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,35KH,1N:CYS56 SG - FES 1N801 S2 2.286 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,35KH,A:HIS225 NE2 - HEM A502 NB 2.135 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,35KH,a:HIS225 NE2 - HEM a501 NA 2.24 A,no covale record; 2.0-2.3 A band,Subtomogram average of the Phaeodactylum tricornutum oxphosome - composite map
+CONTACT,39CX,A:ASP155 OD2 - BR A305 BR 2.238 A,no covale record; 2.0-2.3 A band,"Crystal structure of ZAPP1 (Zinc-Activated Paraoxon Phosphotriesterase 1), a de novo metalloenzyme (Apo)"
+CONTACT,47TQ,0:HIS294 NE2 - 5GP 0401 P 2.225 A,no covale record; 2.0-2.3 A band,Structure of E.coli RtcB2 and 30S subunit complex
+CONTACT,47WO,0:HIS294 NE2 - 5GP 0401 P 1.878 A,no covale record; <2.0 A band,Structure of E.coli RtcB2 and 30S subunit complex
+CONTACT,9P18,A:TYR224 OH - GTP A501 O2' 2.235 A,no covale record; 2.0-2.3 A band,Two protofilament structure of alpha1B and betaI/IVb microtubule bound to GMPCPP
+CONTACT,9PJJ,A:SER332 OG - FRU A402 O4 2.252 A,no covale record; 2.0-2.3 A band,Tetraketide synthase in complex with CoA
+CONTACT,9PJP,A:LYS301 NZ - COA A401 O5A 2.284 A,no covale record; 2.0-2.3 A band,"Tetraketide synthase in complex with CoA, hexanal, and a pentyl diketide"
+CONTACT,9PJR,A:LYS55 NZ - COA A401 O2A 2.283 A,no covale record; 2.0-2.3 A band,Tetraketide synthase in complex with CoA and a pentyl diketide
+CONTACT,9PJT,A:LYS301 NZ - COA A401 O4A 2.284 A,no covale record; 2.0-2.3 A band,Tetraketide synthase in complex with CoA and a pentyl triketide
+CONTACT,9PKA,B:LYS48 NZ - COA B401 O7A 2.281 A,no covale record; 2.0-2.3 A band,Tetraketide synthase in complex with CoA and a propyl diketide
+CONTACT,9PKA,B:LYS301 NZ - COA B401 O4A 2.298 A,no covale record; 2.0-2.3 A band,Tetraketide synthase in complex with CoA and a propyl diketide
+CONTACT,9U16,A:LYS237 NZ - A1JYM A401 C2 1.416 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,B:LYS237 NZ - A1JYM B401 C2 1.451 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,C:LYS237 NZ - A1JYM C402 C2 1.426 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,D:LYS237 NZ - A1JYM D401 C2 1.428 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,E:LYS237 NZ - A1JYM E401 C2 1.429 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,F:LYS237 NZ - A1JYM F401 C2 1.431 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,G:LYS237 NZ - A1JYM G402 C2 1.427 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,H:LYS237 NZ - A1JYM H402 C2 1.432 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,I:LYS237 NZ - A1JYM I402 C2 1.42 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9U16,J:LYS237 NZ - A1JYM J401 C2 1.428 A,no covale record; <2.0 A band,"Class-I fructose 1,6-bisphosphate aldolase from Escherichia coli in complex with fructose 1,6-bisphosphate Schiff base intermediate"
+CONTACT,9YIV,C:TYR141 OH - GOL C503 O3 2.298 A,no covale record; 2.0-2.3 A band,HLA-F single chain dimer with an empty binding groove
+DEFAULT,39OY,"ZN A801 [3 His, 0 Cys] A:HIS20 NE2 2.297 A; A:HIS331 NE2 2.298 A; A:HIS22 NE2 2.299 A",3 of 3 Zn-N(His) at 2.300 A: the default for zinc with fewer than four Cys/His ligands (high-resolution X-ray median 2.03 A),"P. AERUGINOSA PA14 DEAR DODECAMER, an ADP deaminase toxin"
+DEFAULT,34ZT,3:LYS415 NZ - ADP 31001 O2B 1.298 A,"unrecorded N-O pair on the cctbx generic bond value 1.297 A, which is applied at sigma 0.01 once the atoms are within 2.20 A; not a chemical bond",CMG-Mrc1-Tof1-Csm3-Ctf4 - Mcm3-7-4-6 ATPase grip on DNA
