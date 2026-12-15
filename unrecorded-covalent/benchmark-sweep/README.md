@@ -75,6 +75,7 @@ The three tables overlap and none contains another, so their counts must not be 
 |---|---:|---|
 | `covalent_record_gaps.csv` | 116 | one row per site. The join target. |
 | `covalent_record_gaps_by_benchmark.csv` | 158 | one row per site per benchmark, with the full evidence text of each reading in `source_text`. |
+| `clean_set_sweep_table_both_rounds.csv` | 907 | the source table: every audited claim of both rounds and every finding kind, one row per claim (`target` is the benchmark, `verdict` the result). Identical to the file of that name in the Zenodo record. |
 
 ## Columns
 
