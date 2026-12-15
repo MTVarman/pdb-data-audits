@@ -36,7 +36,7 @@ unrecorded-covalent/
   remediation-history/       135 of the 485 were recorded, then removed by a 2024–25 revision and not re-filed
   lp-pdbbind-crosscheck/     20 LP-PDBBind entries that are covalent and labelled covalent=False; the mechanism
   benchmark-overlap/         PoseBusters (0 of 308), Runs N' Poses (7 entries / 23 sites)
-  benchmark-sweep/           62 benchmarks audited against the entries they cite; 120 bond-record gaps in 115 entries, 59 of them not in the strict cut
+  benchmark-sweep/           62 benchmarks audited against the entries they cite; 116 bond-record gaps in 115 entries, each measured in the current file; 47 not in the strict cut
   rnp-boltz2/                Boltz-2 on the 6 Runs N' Poses covalent entries, SMILES-only vs bond-declared
   rnp-chai1/                 Chai-1 on the same six; warhead-to-nucleophile distance measured across both models
   reactive-residues/         811 archive-removed covalent sites classified; 23 non-Cys covalent sites on drug targets
