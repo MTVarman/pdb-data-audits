@@ -1,0 +1,121 @@
+entry,status,protein_residue,protein_resnum,protein_atom,ligand,ligand_atom,distance_A,distance_text,chains,resolution_A,method,removal_date,density,bond_class,on_co_ligand,n_benchmarks,benchmarks,detail_source
+2R9M,never_recorded,CYS,25,SG,Y11,C27,1.878,1.878 A,B,1.97,X-ray,,supported,protein_to_ligand,,3,cov-dox; lp-pdbbind; pdbbind-cleansplit,parsed
+4U6W,never_recorded,MET,309,SD,Q08,C6,1.749,1.749-1.75 A,A,1.83,X-ray,,supported,protein_to_ligand,,3,bi-affinity; lp-pdbbind; pdbbind-cleansplit,parsed
+1NXY,never_recorded,SER,70,OG,SM2,B,1.525,1.525 A,A,1.6,X-ray,,supported,protein_to_ligand,,2,lp-pdbbind; pdbbind-cleansplit,parsed
+2Q6F,never_recorded,CYS,143,SG,PJE,C20,1.92,1.92 A,A,2.00,X-ray,,,protein_to_ligand,,2,grade2; pdbbind-cleansplit,transcribed
+2VJ1,never_recorded,CYS,145,SG,XP1,CAC,1.836,1.836 A,B,2.25,X-ray,,supported,protein_to_ligand,,2,lp-pdbbind; pdbbind-cleansplit,parsed
+3EKM,never_recorded,CYS,254,SG,ZDR,CAN,1.812,1.812-1.823 A,"A,B,C,D,E,F",2.3,X-ray,,supported,protein_to_ligand,,2,biolip2; cov-dox,parsed
+3O0U,never_recorded,CYS,25,SG,O47,C25,1.95,1.95 A,A,1.80,X-ray,,supported,protein_to_ligand,,2,cov-dox; pdbbind-cleansplit,parsed
+5Z1D,never_recorded,CYS,218,SG,95U,C20,1.878,1.878 A,A,2.28,X-ray,,unknown,protein_to_ligand,,2,covalentindb2; lp-pdbbind,transcribed
+6JIJ,never_recorded,CYS,143,SG,PJE,C20,1.76,1.76-1.77 A,"A,B,C",,,,,protein_to_ligand,,2,grade2; pdbbind-cleansplit,transcribed
+7EI4,never_recorded,CYS,90,SG,J3U,CAT,1.76,1.76-1.81 A,"A,B,C,D",1.66,X-ray,,,protein_to_ligand,,2,openplbind; runs-n-poses,parsed
+8DVH,never_recorded,SER,445,OG,BO2,B26,1.47,1.47 A,A,1.90,X-ray,,,protein_to_ligand,,2,neuralplexer3; runs-n-poses,parsed
+1LPP,never_recorded,SER,209,OG,HDS,S1,1.492,1.492 A,,2.18,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+1NYM,never_recorded,SER,70,OG,CXB,B,1.52,1.52 A,,1.2,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+1OHL,never_recorded,LYS,263,NZ,PBG,C3A,1.434,1.434 A,,1.6,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+1XLU,never_recorded,SER,198,OG,ISP,P,1.558,1.558 A,,,,,,protein_to_ligand,,1,biolip2,parsed
+2A4R,never_recorded,SER,139,OG,BNH,C33,1.434,1.434 A,,2.4,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+2AMQ,never_recorded,CYS,145,SG,PJE,C20,1.81,1.81 A,"A,B",,,,,protein_to_ligand,,1,grade2,transcribed
+2PRE,never_recorded,CYS,25,SG,E64,C2,1.819,1.819 A,A,2.70,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+2R9N,never_recorded,CYS,25,SG,Y14,C32,1.911,1.911 A,B,2.00,X-ray,,supported,protein_to_ligand,,1,cov-dox,parsed
+2R9O,never_recorded,CYS,25,SG,Y15,C31,1.887,1.887 A,B,2.00,X-ray,,supported,protein_to_ligand,,1,cov-dox,parsed
+2WOX,never_recorded,CYS,286,SG,NDP,C2N,1.752,1.752 A,,2.3,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+3AAV,never_recorded,SER,177,OG,A2C,CAW,1.55,1.55 A,B,,,,supported,protein_to_ligand,,1,lp-pdbbind,parsed
+3BMO,never_recorded,CYS,168,SG,DTT,S1,1.953,1.953 A,,1.60,X-ray,,,protein_to_ligand,,1,platinum,parsed
+3D23,never_recorded,CYS,145,SG,PJE,C20,1.89,1.89-1.96 A,"A,B,C,D",,,,,protein_to_ligand,,1,grade2,transcribed
+3EJX,never_recorded,CYS,99,SG,ZDP,CAN,1.805,1.805-1.827 A,"A,B,C,D,E,F",1.95,X-ray,,supported,protein_to_ligand,,1,cov-dox,transcribed
+3FV7,never_recorded,SER,81,OG,MXS,C9,1.435,1.435 A,A,2.00,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+3FVF,never_recorded,SER,195,OG,1JZ,C5,1.342,1.342 A,B,1.60,X-ray,,supported,protein_to_ligand,,1,cov-dox,parsed
+3FYZ,never_recorded,SER,81,OG,MXC,C10,1.405,1.405 A,,2.1,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+3FZC,never_recorded,SER,81,OG,MXF,C10,1.432,1.432 A,A,2.00,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+3O0U,never_recorded,CYS,25,SG,C25,O47,1.95,1.95 A,A,1.80,X-ray,,,protein_to_ligand,,1,lp-pdbbind,parsed
+3SH8,never_recorded,SER,70,OG,CED,C8,1.9,1.9 A,A,2.00,X-ray,,,protein_to_ligand,,1,covdock76,parsed
+3TYQ,never_recorded,CYS,366,SG,HI4,C6,1.687,1.687-1.865 A,"A,B",1.60,X-ray,,,protein_to_ligand,,1,cov-dox,transcribed
+4HCT,never_recorded,CYS,442,SG,18R,C20,2.022,2.022 A,A,1.48,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+4LI5,never_recorded,CYS,797,SG,1WY,C20,1.821,1.821 A,A,2.64,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+4QLQ,never_recorded,THR,1,N,38N,C37,1.538,1.538 A,,2.4,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+4QLQ,never_recorded,THR,1,OG1,38N,C31,1.413,1.413 A,,2.4,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+4RKM,never_recorded,CYS,462,SG,HEM,CAB,2.02,2.02 A,,,,,,protein_to_ligand,,1,grade2,parsed
+4X6T,never_recorded,SER,84,OG,3Y6,BAY,1.882,1.882 A,A,1.40,X-ray,,,protein_to_ligand,,1,cov-dox,parsed
+5Y9B,never_recorded,THR,399,OG1,DON,C1D,1.374,1.374 A,,2.15,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+5YJO,never_recorded,CYS,186,SG,8W0,CAJ,1.766,1.766 A,A,2.14,X-ray,,supported,protein_to_ligand,,1,lp-pdbbind,parsed
+5YR5,never_recorded,HIS,212,NE2,OVA,C11,1.535,1.535 A,,1.6,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+6G3Z,never_recorded,LYS,155,NZ,ELE,C2,1.266,1.266 A,,2.35,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+6IJL,never_recorded,CYS,186,SG,A8U,CAR,1.758,1.758 A,A,2.35,X-ray,,,protein_to_ligand,,1,lp-pdbbind,parsed
+6NZG,never_recorded,GLU,526,OE2,C08,L9D,1.43,1.43 A,A,2.43,X-ray,,supported,protein_to_ligand,,1,misato,parsed
+6NZG,never_recorded,GLU,526,OE2,L9D,C08,1.425,1.425 A,,2.43,X-ray,,supported,protein_to_ligand,,1,pdbbind-cleansplit,parsed
+6P4E,never_recorded,CYS,26,SG,GES,C15,1.763,1.763 A,,1.35,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+6WSB,never_recorded,CYS,285,SG,NAD,C3N,1.872,1.872 A,,1.55,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+7DOO,never_recorded,SER,70,OG,NXL,CAN,1.325,1.325-1.33 A,,1.6,X-ray,,,protein_to_ligand,,1,biolip2,parsed
+7RP3,never_recorded,CYS,12,SG,MKZ,C,1.839,1.839 A,,2.0,X-ray,,,protein_to_ligand,,1,protenix,parsed
+7VVP,never_recorded,CYS,145,SG,80I,C26,1.98,1.98 A,B,1.97,X-ray,,,protein_to_ligand,,1,lp-pdbbind,transcribed
+7YCC,never_recorded,CYS,12,SG,IQC,C36,1.82,1.82 A,,1.79,X-ray,,,protein_to_ligand,,1,runs-n-poses,parsed
+7YCE,never_recorded,CYS,12,SG,IQN,C31,1.84,1.84 A,A,1.80,X-ray,,,protein_to_ligand,,1,runs-n-poses,parsed
+7YGQ,never_recorded,HIS,163,NE2,O5,HUR,1.57,1.57 A,B,2.04,X-ray,,,protein_to_ligand,,1,lp-pdbbind,parsed
+7YN3,never_recorded,CYS,17,SG,CA,H,1.77,1.77 A,A,2.10,X-ray,,,protein_to_ligand,,1,neuralplexer3,parsed
+7ZS0,never_recorded,CYS,192,SG,HEC,CAB,1.758,1.758 A,A,,,,,protein_to_ligand,,1,neuralplexer3,parsed
+8I01,never_recorded,GLN,353,CB,UQ0,CM2,1.5,1.5 A,,2.15,X-ray,,,protein_to_ligand,,1,runs-n-poses,parsed
+8IFR,never_recorded,CYS,145,SG,P0O,C11,1.775,1.775 A,,1.66,X-ray,,,protein_to_ligand,,1,protenix,parsed
+8IGX,never_recorded,CYS,145,SG,C2,PQL,1.72,1.72 A,A,1.90,X-ray,,supported,protein_to_ligand,,1,foldbench,parsed
+8JVL,never_recorded,CYS,86,SG,C13,V5L,1.77,1.77 A,A,2.06,X-ray,,supported,protein_to_ligand,,1,foldbench,parsed
+8X6R,never_recorded,CYS,12,SG,Y9D,C46,1.78,1.78-1.81 A,"A,B,C,D,E,F",1.85,X-ray,,,protein_to_ligand,,1,runs-n-poses,transcribed
+9CT8,never_recorded,ASP,12,OD2,A1A,ZX,1.454,1.454 A,,1.28,X-ray,,,protein_to_ligand,,1,protenix,parsed
+6S9X,removed,CYS,310,SG,L1W,CBL,1.827,1.827-1.83 A,A,2.60,X-ray,2025-10-01,supported,protein_to_ligand,,5,covalentindb2; dynamicbind; interformer; optibrium; surfdock,parsed
+1ME3,removed,CYS,25,SG,P10,C2,1.996,1.996 A,A,1.2,X-ray,2024-12-25,unknown,protein_to_ligand,,4,cov-dox; fitted-covalent; lp-pdbbind; pdbbind-cleansplit,transcribed
+6S9W,removed,CYS,310,SG,L1Z,CBL,1.83,1.83 A,A,2.30,X-ray,2025-10-01,supported,protein_to_ligand,,4,dynamicbind; optibrium; pdbbind-cleansplit; surfdock,parsed
+2XYP,removed,CYS,163,SG,XVE,C91,1.793,1.793 A,A,1.86,X-ray,2025-10-01,not_supported,protein_to_ligand,,3,cov-dox; fitted-covalent; hcovdock,parsed
+6M73,removed,TYR,211,OH,LAC,CA,1.389,1.389 A,A,1.70,X-ray,2025-09-17,supported,protein_to_ligand,yes,3,posebusters; rfaa; surfdock,parsed
+1M6D,removed,CYS,25,SG,MYP,CT,1.808,1.808-1.824 A,"A,B",1.7,X-ray,2024-12-25,supported,protein_to_ligand,,2,cov-dox; fitted-covalent,transcribed
+2BKL,removed,SER,533,OG,ZAH,C1,1.454,1.454 A,A,1.50,X-ray,2025-10-01,supported,protein_to_ligand,,2,covbinderinpdb; platinum,parsed
+2O9A,removed,CYS,128,SG,PYR,CA,1.905,1.905 A,A,1.80,X-ray,2024-12-25,supported,protein_to_ligand,,2,pdbbind-cleansplit; protenix,parsed
+2OP3,removed,CYS,25,SG,TF5,C17,1.626,1.626-1.644 A,B,1.60,X-ray,2024-12-25,,protein_to_ligand,,2,cov-dox; fitted-covalent,transcribed
+2OP9,removed,CYS,145,SG,WR1,C2,1.846,1.846 A,B,1.8,X-ray,2024-12-25,,protein_to_ligand,,2,cov-dox; fitted-covalent,parsed
+3N3G,removed,CYS,25,SG,935,C18,1.721,1.721 A,B,1.6,X-ray,2024-12-25,,protein_to_ligand,,2,cov-dox; fitted-covalent,parsed
+5D6F,removed,HIS,231,NE2,57R,C9,1.421,1.421 A,A,1.55,X-ray,2025-10-01,supported,protein_to_ligand,,2,covbinderinpdb; pdbbind-cleansplit,parsed
+5GIT,removed,CYS,151,SG,XXT,C14,1.846,1.846 A,A,2.19,X-ray,2025-09-17,not_supported,protein_to_ligand,,2,cov-dox; fitted-covalent,parsed
+5IYT,removed,CYS,147,SG,NZN,C26,1.79,1.79 A,B,1.73,X-ray,2025-10-01,,protein_to_ligand,,2,cov-dox; fitted-covalent,parsed
+6H0U,removed,CYS,199,SG,FKB,C2,1.863,1.863 A,A,2.3,X-ray,2025-10-01,supported,protein_to_ligand,,2,covbinderinpdb; pdbbind-cleansplit,parsed
+6T5V,removed,CYS,12,SG,MKZ,C,1.816,1.816 A,A,1.31,X-ray,2025-10-01,supported,protein_to_ligand,,2,covalentindb2; covbinderinpdb,transcribed
+1A54,removed,CYS,197,SG,MDC,C1,1.763,1.763 A,A,1.60,X-ray,,,protein_to_ligand,,1,covpdb2,parsed
+1AI8,removed,SER,195,OG,T42,B,1.75,1.75 A,H,1.85,X-ray,,,protein_to_ligand,,1,covpdb2,parsed
+1J12,removed,GLU,172,OE2,EBG,C10,1.404,1.404 A,A,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+1ME4,removed,CYS,25,SG,T10,C6,1.98,1.98 A,A,1.2,X-ray,2024-12-25,,protein_to_ligand,,1,lp-pdbbind,parsed
+2FIR,removed,HIS,57,NE2,0G7,C3,1.815,1.815 A,H,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+3HLL,removed,HIS,64,NE2,PO2,P,1.69,1.69 A,A,1.95,X-ray,2024-09-25,,protein_to_ligand,,1,platinum,parsed
+3N3G,removed,CYS,25,SG,C18,B221,1.72,1.72 A,B,1.60,X-ray,2024-12-25,not_supported,protein_to_ligand,,1,lp-pdbbind,parsed
+4CAZ,removed,CYS,286,SG,TXE,C2N,1.618,1.618 A,B,2.55,X-ray,2025-10-01,,protein_to_ligand,,1,protenix,parsed
+4R1E,removed,GLY,802,N,CA,L,1.32,1.32 A,B,1.98,X-ray,,,protein_to_ligand,,1,misato,parsed
+5D3Z,removed,SER,142,OG,57H,P,1.747,1.747 A,A,2.10,X-ray,2024-12-25,supported,protein_to_ligand,,1,protenix,parsed
+5X79,removed,TYR,109,OH,GF5,S02,1.737,1.737 A,A,,,2025-09-17,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+5Y2F,removed,LYS,5,NZ,C1,HDR,1.34,1.34 A,C,2.53,X-ray,2025-09-17,supported,protein_to_ligand,,1,misato,parsed
+5Y2Y,removed,ASP,106,OD1,8LL,C26,1.391,1.391 A,A,2.27,X-ray,2025-09-17,,protein_to_ligand,,1,protenix,parsed
+6DDH,removed,ASP,54,OD2,IMP,C5,1.383,1.383 A,A,2.35,X-ray,2024-12-25,supported,protein_to_ligand,,1,protenix,parsed
+6GJK,removed,CYS,51,SG,F0Z,S,2.036,2.036 A,,,,2025-10-01,not_supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6GXY,removed,CYS,40,SG,FFN,C01,1.981,1.981 A,A,1.80,X-ray,2025-10-01,,protein_to_ligand,,1,protenix,parsed
+6H2G,removed,SER,70,OG,FK2,C,1.391,1.391 A,A,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6KFR,removed,LYS,290,NZ,PLP,C4A,1.43,1.43 A,A,3.10,X-ray,2025-03-12,supported,protein_to_ligand,,1,protenix,parsed
+6S9W,removed,CYS,310,SG,CBL,L1Z,1.83,1.83 A,A,2.30,X-ray,2025-10-01,supported,protein_to_ligand,,1,interformer,parsed
+6SLJ,removed,CYS,20,N,PLM,C601,1.43,1.43 A,C,3.04,X-ray,2025-06-30,,protein_to_ligand,,1,protenix,parsed
+6T5U,removed,CYS,12,SG,MKW,C,1.695,1.695 A,A,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6V8C,removed,LYS,292,NZ,QRM,C5,1.459,1.459 A,A,1.90,X-ray,2024-12-25,supported,protein_to_ligand,,1,protenix,parsed
+6WYF,removed,CYS,157,SG,RFT,C20,1.819,1.819 A,A,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6WYG,removed,CYS,157,SG,RFT,C20,1.827,1.827 A,,,,2024-12-25,not_supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6WYH,removed,CYS,157,SG,RFT,C20,1.815,1.815 A,,,,2024-12-25,not_supported,protein_to_ligand,,1,covbinderinpdb,parsed
+6Y3W,removed,CYS,180,SG,O85,S01,2.019,2.019 A,B,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7B3E,removed,CYS,145,SG,MYC,C19,1.696,1.696 A,,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7D9E,removed,THR,364,OG1,DON,C1D,1.376,1.376 A,B,,,2025-09-17,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7DPP,removed,CYS,145,SG,MYC,C19,1.77,1.77 A,A,2.10,X-ray,2025-01-01,,protein_to_ligand,,1,openplbind,parsed
+7F1V,removed,LYS,211,NZ,7XF,CAL,1.315,1.315 A,A,2.25,X-ray,2025-01-01,,protein_to_ligand,,1,runs-n-poses,parsed
+7KRC,removed,TYR,181,OH,X2J,S1A,1.714,1.714 A,A,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7KRD,removed,TYR,181,OH,X2S,S,1.476,1.476 A,A,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7KRF,removed,TYR,181,OH,X2G,S1A,1.652,1.652 A,A,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7LNM,removed,LYS,292,NZ,Y7S,C17,1.277,1.277-1.303 A,,,,2024-12-25,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7NH4,removed,CYS,310,SG,UCE,C37,1.821,1.821 A,A,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7NH5,removed,CYS,310,SG,UC8,C39,1.767,1.767 A,A,,,2022-01-18,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7ORE,removed,CYS,154,SG,0EI,C32,1.836,1.836 A,A,,,2025-10-01,supported,protein_to_ligand,,1,covbinderinpdb,parsed
+7XU3,removed,ASN,121,ND2,BLA,CAB,1.431,1.431 A,A,,,2025-06-18,,protein_to_ligand,,1,protenix,parsed
+7ZLS,removed,CYS,111,SG,C24,JH9,1.77,1.77 A,J,1.92,X-ray,2025-01-01,,protein_to_ligand,,1,foldbench,parsed
+8CZK,removed,DBU,4,CB,GSH,SG2,1.64,1.64-1.68 A,"C,D",1.91,,2024-12-25,,residue_to_ligand,,1,neuralplexer3,transcribed
+8JCJ,removed,CYS,145,SG,PBP,CH,1.792,1.792 A,,1.70,X-ray,2025-05-28,supported,protein_to_ligand,,1,protenix,parsed
+8JCM,removed,CYS,145,SG,AJF,C01,1.809,1.809 A,,1.61,X-ray,2025-05-28,supported,protein_to_ligand,,1,protenix,parsed
+8TTJ,removed,GLU,460,OE2,6CW,N,1.299,1.299 A,A,1.98,X-ray,2025-07-23,,protein_to_ligand,,1,protenix,parsed
