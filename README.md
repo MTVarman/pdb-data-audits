@@ -63,6 +63,7 @@ Kept in sync with the table on [github.com/MTVarman](https://github.com/MTVarman
 
 | Date | What | Where |
 |---|---|---|
+| Dec 2026 | *What 62 protein-ligand benchmarks get wrong about the Protein Data Bank entries they cite* (technical note): 62 docking, co-folding, affinity and covalent benchmarks audited against the entries they cite; 287 confirmed findings on 238 entries, at least one in 49 of the 62; the 158 bond-record findings are 116 sites in 115 entries, each measured in the current file (`unrecorded-covalent/benchmark-sweep/`) | [Zenodo 10.5281/zenodo.25238548](https://doi.org/10.5281/zenodo.25238548) |
 | Nov 2026 | *Protein–ligand bond records in the Protein Data Bank follow a distance table in its processing software, the bonds outside it are listed as close contacts, and the clash check gives boron a 0.20 Å radius* (technical note) | [Zenodo 10.5281/zenodo.24295881](https://doi.org/10.5281/zenodo.24295881) |
 | Nov 2026 | *Bonds inside the processing distance window that the Protein Data Bank still leaves unrecorded, and how much of them the ligand code's history predicts* (technical note) | [Zenodo 10.5281/zenodo.24285353](https://doi.org/10.5281/zenodo.24285353) |
 | Nov 2026 | *Unrecorded covalent bonds to cysteine concentrate by wwPDB processing site: a 24,144-entry scan of _struct_conn records, with two matched cases* (dataset; `unrecorded-covalent/cys-ligand-sites/`) | [Zenodo 10.5281/zenodo.24223029](https://doi.org/10.5281/zenodo.24223029) |
