@@ -76,6 +76,20 @@ From the 2026-11-11 release on, CONTACT measures to the correct symmetry image o
 the ligand atom. Before that a contact made across a crystal symmetry
 operator was listed with the distance to the unmoved copy.
 
+From the 2026-12-23 release on, PARITY measures each cysteine sulfur to the
+two heme carbons that carry the thioethers (`CAB`, `CAC`) by name. Before that
+it took the nearest heme carbon, which in a distorted site can be the methyl
+beside them (`CBB`, `CBC`), so a listed distance could be to the wrong atom.
+From the same week a GEOMETRY row whose two residues have a bond record on
+other atoms names that bond instead of saying "recorded". In the 2026-12-16
+week the six cytochrome c1 rows (9P1L, 9P2T, 9P2V, 9P2W) are sulfur on the
+methyl carbon; the recorded thioethers beside them measure 1.77–1.90 Å.
+Re-running both weeks that have PARITY rows with the new measurement keeps
+every count and moves one state: 9OCV `c192` (2026-11-04) was listed
+`UNRECORDED` at 1.766 Å, which is each sulfur against a pyrrole ring carbon
+(`C2C`, `C2B`); to `CAB` / `CAC` it is 3.80 and 3.42 Å, `UNBONDED_DISPLACED`.
+The filed weeks stand as filed.
+
 ## Running it
 
 ```

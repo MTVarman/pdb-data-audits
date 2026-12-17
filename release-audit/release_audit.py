@@ -76,6 +76,7 @@ def fetch(args):
 BOND_MAX = 2.30      # generous upper edge for a C-S thioether
 SITE_MAX = 12.0      # a heme belonging to this motif is at least this close
 HIS_FE_MAX = 2.8     # axial His NE2-Fe; beyond this the His is not coordinating
+THIOETHER_C = ('CAB', 'CAC')   # the two heme c carbons that carry the thioethers
 
 
 def _records(block):
@@ -133,7 +134,13 @@ def heme_c_sites(block, st):
             his_fe = round(best[0], 2) if ne2 is not None else None
 
             _, hch, hres = best
-            carb = [a for a in hres if a.element.name == 'C' and a.occ > 0]
+            # The thioethers are made to CAB and CAC, by name. Measuring to the
+            # nearest heme carbon instead can report the methyl beside them
+            # (CBB / CBC), which is not the bond. Fall back to every carbon
+            # only if a file names neither.
+            carb = [a for a in hres if a.name in THIOETHER_C and a.occ > 0]
+            if not carb:
+                carb = [a for a in hres if a.element.name == 'C' and a.occ > 0]
             det = []
             for cy, sg in sgs:
                 if sg is None:
@@ -299,13 +306,18 @@ def scan(path):
     }
 
     rec = set()
+    rec_atoms = collections.defaultdict(set)   # residue pair -> atom pairs on record
     for r in b.find('_struct_conn.', ['conn_type_id',
                                       'ptnr1_auth_asym_id','ptnr1_auth_comp_id','ptnr1_auth_seq_id',
-                                      'ptnr2_auth_asym_id','ptnr2_auth_comp_id','ptnr2_auth_seq_id']):
+                                      'ptnr2_auth_asym_id','ptnr2_auth_comp_id','ptnr2_auth_seq_id',
+                                      '?ptnr1_label_atom_id','?ptnr2_label_atom_id']):
         if r[0] not in ('covale', 'disulf'):
             continue
         a = (r[1], r[2], r[3]); c = (r[4], r[5], r[6])
         rec.add((a, c)); rec.add((c, a))
+        if r.has(7) and r.has(8):
+            n1, n2 = r[7].strip('"\''), r[8].strip('"\'')
+            rec_atoms[(a, c)].add((n1, n2)); rec_atoms[(c, a)].add((n2, n1))
 
     model = st[0]
     ns = gemmi.NeighborSearch(model, st.cell, 3).populate()
@@ -335,10 +347,16 @@ def scan(path):
                         key = ((ch.name, res.name, str(res.seqid.num)),
                                (c.chain.name, c.residue.name, str(c.residue.seqid.num)))
                         is_rec = key in rec
+                        # The record is kept per pair of residues. When it names
+                        # other atoms than the two measured here, say which.
+                        other = ''
+                        pairs = rec_atoms.get(key, set())
+                        if is_rec and pairs and (a.name, c.atom.name) not in pairs:
+                            other = ', '.join(sorted(f'{p}-{q}' for p, q in pairs))
                         contacts.append([entry, ch.name, res.name, res.seqid.num, a.name,
                                          c.residue.name, c.chain.name, c.residue.seqid.num,
                                          c.atom.name, c.atom.element.name, round(d, 3),
-                                         'recorded' if is_rec else 'unrecorded'])
+                                         'recorded' if is_rec else 'unrecorded', other])
     return entry, meta, contacts, heme_c_sites(b, st), defaults
 
 
@@ -400,10 +418,11 @@ def main():
     # --- GEOMETRY: closer than any real bond between these two elements ---
     for c in all_contacts:
         if c[10] < bond_floor(c):
+            status = (f'not the recorded bond, which is {c[12]}' if c[12] else c[11])
             findings.append(['GEOMETRY', c[0],
                              f'{c[1]}:{c[2]}{c[3]} {c[4]} - {c[5]} {c[8]} {c[10]} A',
                              f'shorter than any real {prot_element(c[4])}-{c[9].upper()} bond'
-                             f' ({bond_floor(c):.2f} A floor); atoms overlap ({c[11]})',
+                             f' ({bond_floor(c):.2f} A floor); atoms overlap ({status})',
                              metas.get(c[0], {}).get('title', '')])
 
     # --- CONTACT: unrecorded, at or above the shortest real bond ---
