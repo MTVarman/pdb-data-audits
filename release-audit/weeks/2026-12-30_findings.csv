@@ -1,0 +1,74 @@
+check,entry,detail,note,title
+CONTACT,10FP,A:ARG178 NH1 - NAG A601 O6 2.29 A,no covale record; 2.0-2.3 A band,PGT130 Fab in complex with HIV-1 BG505 MD39 SOSIP and 35O22 Fab
+CONTACT,21JJ,A:HIS153 NE2 - FMT A304 O2 1.799 A,no covale record; <2.0 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y0881
+CONTACT,21JJ,A:HIS251 ND1 - FMT A304 O2 2.056 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y0881
+CONTACT,21JN,A:ASP118 OD1 - A1E3M A303 O01 2.196 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,A:HIS240 NE2 - A1E3M A303 O12 2.15 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,B:ASP118 OD1 - A1E3M B303 O01 2.233 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,B:ASN210 ND2 - A1E3M B303 O04 2.185 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,C:ARG205 NH1 - A1E3M C303 O11 2.209 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,D:ARG205 NH2 - A1E3M D303 O11 2.096 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,D:ASN210 ND2 - A1E3M D303 O04 1.962 A,no covale record; <2.0 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,E:ASP118 OD1 - A1E3M E303 O01 2.243 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,E:ASP118 OD2 - A1E3M E303 O01 2.273 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,E:ARG205 NH2 - A1E3M E303 O11 1.945 A,no covale record; <2.0 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,21JN,E:ASN210 ND2 - A1E3M E303 O04 2.085 A,no covale record; 2.0-2.3 A band,Metallo-Beta-Lactamase VIM-2 in Complex with MBL/SBL Inhibitor Y08121
+CONTACT,22BW,A:HIS101 NE2 - FAD A701 C8M 1.8 A,no covale record; <2.0 A band,The Cryo-EM structure of Fusarium graminearum succinate dehydrogenase in complex with B14
+CONTACT,22BZ,A:HIS101 NE2 - FAD A701 C8M 1.798 A,no covale record; <2.0 A band,The Cryo-EM structure of Fusarium graminearum succinate dehydrogenase in complex with B37
+CONTACT,22BZ,A:SER459 OG - FAD A701 O3' 2.227 A,no covale record; 2.0-2.3 A band,The Cryo-EM structure of Fusarium graminearum succinate dehydrogenase in complex with B37
+CONTACT,22WW,B:THR735 OG1 - ADP B801 O2A 2.231 A,no covale record; 2.0-2.3 A band,cryo-EM structure of HAK5 from Arabidopsis
+CONTACT,23II,A:ARG217 NH2 - PO4 A305 O4 2.267 A,no covale record; 2.0-2.3 A band,Human Phospholipid phosphatase 1 bound to MAG
+CONTACT,23II,B:ARG217 NH2 - PO4 B306 O4 2.258 A,no covale record; 2.0-2.3 A band,Human Phospholipid phosphatase 1 bound to MAG
+CONTACT,23II,C:ARG217 NH2 - PO4 C306 O4 2.251 A,no covale record; 2.0-2.3 A band,Human Phospholipid phosphatase 1 bound to MAG
+CONTACT,23II,D:ARG217 NH2 - PO4 D306 O4 2.259 A,no covale record; 2.0-2.3 A band,Human Phospholipid phosphatase 1 bound to MAG
+CONTACT,27BB,A:HIS101 NE2 - FAD A701 C8M 1.801 A,no covale record; <2.0 A band,The Cryo-EM structure of Fusarium graminearum succinate dehydrogenase in complex with pydiflumetofen
+CONTACT,28QS,A:ARG119 NH1 - SO4 A302 O3 2.208 A,no covale record; 2.0-2.3 A band,Crystal structure of the reduced sensor domain of VbrK from Vibrio parahaemolyticus
+CONTACT,28TY,I:ASN86 ND2 - AXT I202 O24 1.306 A,no covale record; <2.0 A band,X-ray structure of alpha-crustacyanin from Homarus americanus at 6.3 A resolution
+CONTACT,28TY,X:TYR213 OH - AXT f201 O3 2.217 A,no covale record; 2.0-2.3 A band,X-ray structure of alpha-crustacyanin from Homarus americanus at 6.3 A resolution
+CONTACT,28TY,X:TYR250 OH - AXT e202 O3 2.18 A,no covale record; 2.0-2.3 A band,X-ray structure of alpha-crustacyanin from Homarus americanus at 6.3 A resolution
+CONTACT,28TY,X:TYR287 OH - AXT d201 O3 2.246 A,no covale record; 2.0-2.3 A band,X-ray structure of alpha-crustacyanin from Homarus americanus at 6.3 A resolution
+CONTACT,28TY,X:TYR324 OH - AXT c201 O3 2.205 A,no covale record; 2.0-2.3 A band,X-ray structure of alpha-crustacyanin from Homarus americanus at 6.3 A resolution
+CONTACT,28TZ,X:TYR29 OH - AXT a201 O3 2.216 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of alpha-crustacyanin 8-mer from Homarus americanus
+CONTACT,28TZ,X:TYR140 OH - AXT X401 O3 1.683 A,no covale record; <2.0 A band,Cryo-EM structure of alpha-crustacyanin 8-mer from Homarus americanus
+CONTACT,28TZ,X:TYR288 OH - AXT h201 O3 2.188 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of alpha-crustacyanin 8-mer from Homarus americanus
+CONTACT,28UD,X:TYR141 OH - AXT e201 O3 2.271 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of alpha-crustacyanin 16-mer from Homarus americanus
+CONTACT,28UD,f:THR64 OG1 - AXT f201 O4 2.296 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of alpha-crustacyanin 16-mer from Homarus americanus
+CONTACT,28UD,n:GLN41 NE2 - AXT n201 O3 2.287 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of alpha-crustacyanin 16-mer from Homarus americanus
+CONTACT,35XK,E:TYR331 OH - NAG l1 O7 2.193 A,no covale record; 2.0-2.3 A band,426c-DG3 WITO.33 chimeric HIV-1 Env in complex with VRC01UCA Fab
+CONTACT,35XK,E:THR395 OG1 - NAG E601 O6 2.201 A,no covale record; 2.0-2.3 A band,426c-DG3 WITO.33 chimeric HIV-1 Env in complex with VRC01UCA Fab
+CONTACT,36CZ,C:GLU9 OE1 - NAG D301 O4 2.257 A,no covale record; 2.0-2.3 A band,IL7Ra bound with de novo minibinder Ferredoxin Scaffold with 6 mutations
+CONTACT,36QI,A:HIS174 NE2 - P5S A301 N 2.007 A,no covale record; 2.0-2.3 A band,TRAAK bound to copper(II) and phosphatidylserine in DM
+CONTACT,36QI,A:HIS178 NE2 - P5S A301 O 1.736 A,no covale record; <2.0 A band,TRAAK bound to copper(II) and phosphatidylserine in DM
+CONTACT,36QJ,A:HIS178 NE2 - P5S A301 O 2.107 A,no covale record; 2.0-2.3 A band,TRAAK bound to copper(II) and phosphatidylserine in Salipro
+CONTACT,36QM,A:HIS216 NE2 - P5S A401 O 2.298 A,no covale record; 2.0-2.3 A band,"TREK2-HH in complex with Nb76, copper(II) and phosphatidylserine in GDN from liposomes"
+CONTACT,36QM,C:HIS216 NE2 - P5S C401 O 2.298 A,no covale record; 2.0-2.3 A band,"TREK2-HH in complex with Nb76, copper(II) and phosphatidylserine in GDN from liposomes"
+CONTACT,36QO,A:HIS216 NE2 - P5S A401 N 1.712 A,no covale record; <2.0 A band,"TREK2-HH in complex with Nb76, copper(II) and phosphatidylserine in OGNG"
+CONTACT,38RG,G:CYS62 SG - SF4 G501 S2 2.15 A,no covale record; 2.0-2.3 A band,Reprocessed crystal structure of the AvNifEN complex
+CONTACT,38RG,G:CYS124 SG - SF4 G501 S4 2.197 A,no covale record; 2.0-2.3 A band,Reprocessed crystal structure of the AvNifEN complex
+CONTACT,38RG,H:ARG165 NH2 - S5Q H502 S1A 1.629 A,no covale record; <2.0 A band,Reprocessed crystal structure of the AvNifEN complex
+CONTACT,40ID,B:ARG723 NH1 - SO4 A909 O3 2.275 A,no covale record; 2.0-2.3 A band,Crystal structure of Macaca mulatta TLR7(27-839 N167Q N389Q N488Q N799Q 440-LVPRGS-445) in complex with agonist compound 7
+CONTACT,44VO,A:MET334 SD - ATP A801 C3' 2.124 A,no covale record; 2.0-2.3 A band,Dodecameric hMCC
+CONTACT,45RY,B:ASN311 ND2 - FAD B601 O2 2.271 A,no covale record; 2.0-2.3 A band,Co-crystal structure of AvmO1_Y282R+V352L and Alchivemycin A
+CONTACT,9VXJ,A:HIS99 NE2 - FAD A701 C8M 1.8 A,no covale record; <2.0 A band,Cryo-EM structure of human succinate dehydrogenase in complex with pydiflumetofen
+CONTACT,9VXJ,A:SER456 OG - FAD A701 O3' 2.196 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of human succinate dehydrogenase in complex with pydiflumetofen
+CONTACT,9WFJ,1:ARG45 NH1 - CLA 11003 O1A 2.226 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,1:ARG102 NH2 - CLA 11007 O1D 2.161 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,1:GLU136 OE2 - CLA 11008 NB 2.236 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,3:ARG256 NH1 - CLA 31003 O1A 2.216 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,4:ARG417 NH2 - CLA 41006 O1A 2.046 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,4:GLU422 OE1 - CLA 41002 NA 2.029 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,4:ARG512 NH1 - CLA 41002 C1D 1.946 A,no covale record; <2.0 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,5:ARG201 NH1 - CLA 5405 O1A 2.271 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,7:ARG102 NH2 - CLA 71007 O1D 2.102 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,7:THR128 OG1 - CLA 71008 CAA 2.294 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,8:ARG474 NH2 - CLA 81006 O1D 2.104 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,9:ARG256 NH1 - CLA 91003 O1A 1.834 A,no covale record; <2.0 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,9:GLU362 OE1 - CLA 91005 NA 2.27 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,X:ARG474 NH1 - CLA X1003 O1A 2.257 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,B:SER173 OG - CLA B814 O1D 2.179 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,B:ARG410 NH2 - CLA B832 O1D 1.266 A,no covale record; <2.0 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,B:TYR670 OH - CLA B807 OBD 2.141 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,6:GLU402 OE1 - CLA 61002 NA 2.168 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WFJ,6:LYS513 NZ - CLA 61010 CAA 2.258 A,no covale record; 2.0-2.3 A band,Cryo-EM of PSI-LHCI-LHCII from phototrophic flagellate Euglena gracilis
+CONTACT,9WY4,F:SER269 OG - PLP E401 O3P 2.048 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of Vibrio harveyi CqsS-CqsA complex
+CONTACT,9WY4,C:SER269 OG - PLP D401 O1P 2.294 A,no covale record; 2.0-2.3 A band,Cryo-EM structure of Vibrio harveyi CqsS-CqsA complex
