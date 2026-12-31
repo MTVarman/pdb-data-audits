@@ -63,6 +63,8 @@ Kept in sync with the table on [github.com/MTVarman](https://github.com/MTVarman
 
 | Date | What | Where |
 |---|---|---|
+| Dec 2026 | 8 of the 88 entries in MGBench, the molecular-glue ternary-complex benchmark, have the glue covalently bonded to Cys38 of 14-3-3 sigma; seven of the eight record the bond and 8A6H lost its record in a 2025-10-01 wwPDB revision | [yiyanliao/MGBench #2](https://github.com/yiyanliao/MGBench/issues/2) |
+| Dec 2026 | 469 of 1,885 measured cysteine sulfurs are covalently bonded to a ligand, and `hetatm: False` deletes that ligand before the sulfur's solvent-accessible area is computed | [Lexi1014/covalent-ligandability-audit #1](https://github.com/Lexi1014/covalent-ligandability-audit/issues/1) |
 | Dec 2026 | A flags file and the script that regenerates it, offered to Matcha alongside issue #56: one row per flagged entry of the 671 its two test lists name, rebuilt from the deposits | [LigandPro/Matcha PR #57](https://github.com/LigandPro/Matcha/pull/57) |
 | Dec 2026 | 19 of 671 entries named by `pdbbind_test.txt` and `posebusters_v2.txt` carry a residue within 5 Å of the scored ligand that the deposit does not declare as a mutation, among them six KRAS G12C entries whose mutation field names only C51S, C80L and C118S | [LigandPro/Matcha #56](https://github.com/LigandPro/Matcha/issues/56) |
 | Dec 2026 | 76 of 2,472 labelled binding sites include a residue the entry does not declare as a mutation (coach420 and holo4k-sc) | [quanlin-wu/unisite #8](https://github.com/quanlin-wu/unisite/issues/8) |
