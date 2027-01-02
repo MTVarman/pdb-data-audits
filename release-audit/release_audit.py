@@ -290,7 +290,7 @@ def scan(path):
     """Returns (entry, meta, contacts, hemes, defaults). Imported lazily so the parent
     process never holds gemmi state."""
     import gemmi
-    entry = os.path.basename(path)[:4]
+    entry = os.path.basename(path).split('.')[0]   # whole ID: 9OCS or pdb_1000axyz
     doc = gemmi.cif.read(path)
     b = doc.sole_block()
     st = gemmi.make_structure_from_block(b)
